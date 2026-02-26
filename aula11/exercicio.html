@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedágio</title>
+</head>
+<body>
+    <h1>Cobrança do Pedágio</h1>
+    <input type="text" id="cob1">
+    <input type="button" value="Averiguando" onclick="processando()"> 
+    <div id="res">Averiguando...</div>
+
+    <script>
+        function processando(){
+var card = (document.getElementById('cob1').value);
+var res = document.getElementById('res');
+
+res.innerHTML=`Sua forma de pagamento é ${cob1}`
+
+
+
+
+if(card=='Connect Car'){
+    res.innerHTML='Voce está liberado, siga adiante';
+
+
+}else {
+
+    res.innerHTML='Acesso proibido , não aceitamos sua forma de pagamento! ';
+}
+}
+
+    </script>
+    
+</body>
+</html>

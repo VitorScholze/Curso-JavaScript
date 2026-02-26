@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+      font : normal 20pt Arial;
+
+
+        }
+    </style>
+</head>
+<body>
+    
+    <script>
+        window.alert('Para acessar é preciso ter 15 a 18 anos!')
+       var ano= Number(window.prompt  ('Insira o ano atual'))
+       var nasc= Number(window.prompt ('Insira sua data de nascimento'))
+       var soma = ano - nasc
+       document.write(`Sua idade é de ${soma} Anos , Voce está `)
+       soma >=15 && soma<=18 ? document.write('LIBERADO') : document.write('RECUSADO')
+       
+
+    </script>
+</body>
+</html>

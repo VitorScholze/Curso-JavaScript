@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXERCICIOS</title>
+
+    <style>
+body {
+font: normal 10pt Arial;
+width: 18px;
+color: blueviolet;
+align-items: normal;
+}
+input{
+font: normal 18pt Arial;
+width: 200pt;
+}
+
+div#res {
+    font: normal 18pt Arial;
+    margin-top: 20px;
+}
+
+
+
+    </style>
+</head>
+
+<body>
+<h1>Média de Valores</h1>
+<input type="number" id="nmr1">
+<input type="number" id="nmr2">
+<input type="button" value="Calcular Média" onclick="calcularMedia()">
+<div id="res">Resultado</div>
+
+<script>
+    function calcularMedia() {
+var n1 = Number (document.getElementById('nmr1').value);
+var n2 = Number (document.getElementById('nmr2').value);
+var media = (n1+n2) / 2;
+document.getElementById('res').innerHTML=`A média entre os números ${n1} e ${n2} é igual a<strong> ${media}</strong>`;
+}
+
+
+</script>
+
+    
+</body>
+</html>
